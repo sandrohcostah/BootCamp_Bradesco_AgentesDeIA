@@ -1,0 +1,12 @@
+#01 Introdução ao DIO Agent - Seu Parceiro de Jornada
+  O agente conhece todos os dados da DIO, ajudando a entender os dados
+  Harness é o programa onde a conversa com o agente acontece
+    O agente é o professor, o harness é a sala de aula
+
+#02 Instale um harness
+  'Google Antigravity' ou 'Hermes agent'
+
+#03 Configure o DIO agent
+  'https://github.com/digitalinnovationone/dio-agent'
+  Ir em novo projeto >> escolher a pasta que clonei o git
+

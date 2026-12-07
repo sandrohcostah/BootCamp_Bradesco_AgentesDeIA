@@ -1,0 +1,15 @@
+# https://github.com/digitalinnovationone/potencializando-estudos-carreira-com-ia
+
+#01 Como uma Boa Pergunta Muda Tudo
+  Quanto mais detalhada for a pergunta, melhor a resposta, pois o chat vai ter mais contexto
+  Chatbots são consultores disponiveis 24h
+
+#02 Trabalhe Lado a Lado (Copilotos)
+  Copilotos dão mais contextos, estão sempre ao seu lado como se fosse uma colega de trabalho
+
+#03 Delegue e Acompanhe (Agentes)
+  Os agentes são como delegarr uma tarefa a alguém de confiança
+    Você explica o que precisa, ele analisa a situação, decide como resolver e executa.
+  Os agentes tem mais autonomia, desde que você dê autonomia pra eles
+  'Google antigravity' = Junta vários modelos de IA em um lugar só
+    Tem opção gratuita

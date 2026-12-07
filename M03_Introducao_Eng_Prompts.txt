@@ -1,0 +1,27 @@
+#01 Introdução à Engenharia de Prompts
+  Arquitetura Transformer usa mecanismos de atenção para processar palavras em sequência considerando o contexto de cada palavra em relação a todas as palavras do texto
+    Não é de forma linear igual a maioria dos outros modelos
+    Resulta em respostas mais coerentes
+  Quando você fornece um prompt a um modelo de linguagem ele converte o seu texto em uma sequência de tokens, que são unidade básicas que podem ser partes de palavras ou até mesmo caracteres e essa sequência é processada pelas camadas de atenção e por outras transformações até gerar a resposta
+  Ferramenta 'Tokenizer' da openAI mostra essa transformação em tokens
+  O modelo lembra do que foi dito a partir da 'janela de contexto'
+    É o limite de tokens que o modelo consegue processar simultaneamente
+  Principais elementos de um prompt:
+    Instrução incial
+    Contexto adequado
+    Exemplos: Orientar o modelo sobre o que queremos
+    Dados de entrada: São problemas que nós queremos que o modelo processe
+    Formato da saída: o que quero que o modelo retorne?
+
+#02 Aplicações práticas da engenharia de Prompts
+  É importante entender que as mensagens enviadas no prompt podem influenciar a resposta dada pelo modelo
+  É importante atentar a algumas considerações:
+    Prompts enviesados: Prompts que sugerem ou induzem o modelo a uma resposta, o que limita o modelo a dar uma resposta mais ampla
+    Alucinações: Ocorre quando o modelo inventa alguma informação pra preencher uma lacuna na resposta
+    Considerações éticas
+    Privacidade e segurança
+
+Pesquisar sobre:
+# Técnicas de engenharia de prompt
+# Parâmetros de inferência
+https://elidianaandrade.gitbook.io/cursos/introducao-a-engenharia-de-prompts

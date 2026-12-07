@@ -1,0 +1,26 @@
+#01 Como a Inteligência Artificial Nasceu
+  Alan Turing
+    Criou o jogo da imitação
+    A ideia dele era descobrir se um dialogo era de uma pessoa ou uma máquina
+  Joseph Weizenbaum
+    Criou o primeiro chatbot do mundo em 1986
+    O nome do chat era Eliza, e era baseado no jogo da imitação. Conforme ia interagindo com ela, ela ia absorvendo as conversas, aprendendo sobre o contexto
+  Kanneth Colby (Psiquiatra)
+    Criou o Parry, um projeto dentro de uma universidade, uma Eliza mais evoluida
+  2010 a IBM lança o IMB Watson
+    Baixava a IA e podia treinar a própria IA
+    Usava o processamento de linguagem natural PLN
+
+#02 Como uma Inteligencia Artificial é treinada e o que são LLMs
+  Tokens = Parametros
+  Quanto maior o dicionário de tokens mais ela vai conseguir conversar com você
+  Large Language Model (LLM) = Significa que ela tem um grande vocabulário
+  SLMs = São mais leves, menos Parametros
+
+#03 Entendendo Deep Learning
+  Deep Learning = É como se fosse um neurônio artificial
+    É uma maneira de acessar conhecimentos conectados
+
+#04 A Era das IAs Generativas
+  IA não reconhece só coisas, ela tem capacidade de gerar coisas
+  
