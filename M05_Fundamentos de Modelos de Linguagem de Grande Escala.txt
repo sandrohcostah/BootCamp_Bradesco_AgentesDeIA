@@ -1,0 +1,20 @@
+#01 Principais características dos LLMs
+  São baseados na arquitetura dos transformers
+  LLM possui duas características fundamentais:
+    'Capacidade de generalização': É a habilidade do modelo entender e responder coisas que ele nunca viu antes.
+      Isso economiza esforço porque não precisa criar um modelo pra cada objetivo
+    'Capacidade de escalabilidade': Seria a quantidade de parâmetros e o treinamento
+
+#02 Desafios no Desenvolvimento de LLMs
+  Os desafios estão em 3 grandes àreas:
+    'Técnicos'
+      Começa na base de dados, são precisos muitos dados
+      Dificuldade de coletar dados representativos e sem viés e filtrar tudo
+      É preciso manter o modelo sempre atualizado sem perder qualidade
+    'Computacionais'
+      Potência, energia e dinheiro
+    'Éticos e de privacidade'
+      Ele pode acabar aprendendo e vazando dados sensiveis
+  Diferença entre LLM e modelo tradicional:
+    Enquanto nos tradicionais precisa de menor volume, os LLMs precisam de bilhões de tokens
+    Modelos tradicionais usam uma faixa média de processamento, os LLMs tem um custo extremamente alto

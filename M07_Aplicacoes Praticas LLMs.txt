@@ -1,0 +1,60 @@
+#01 Introdução às Aplicações Práticas de LLMs
+  'LangChain': Ele permite orquestrar fluxos complexos de LLMs
+    Ele permite montar cadeias de prompts, armazenar memória de conversa, integrar base de dados e conectar multiplas ferramentas como agentes, bancos vetoriais e APIs externos.
+    Ideal para desenvolvedores que querem criar aplicacções robustas com multiplos passos ou contexto dinâmico.
+  'OpenIA API': Caminho para usar modelos chatGPT, simples e rápido e com documentação acessível
+    Ideal para: prtótipos, sistemas rápidos e apps que usam linguagem natural.
+  'Hugging face inference API': Oferece APIs prontas como Falcon, Mistral, Lhama
+    Ideal para: projetos que exigem mais controle, portabildiade e transparência
+  'Google Vertex AI, AWS Bedrock e Azure OpenAI': São plataformas completas de IA, com bastante segurança, escalabilidade, gestão de tokens, controles de acesso e dashboards integrados.
+    Ideal para: Empresas maiores, projetos ocm governança, dados sensíveis e uso corporativo de LLMs em larga escala.
+  'CrewAI': Permite criar agentes autônomos
+    Ideal para: automações mais complexas, com divisão de tarefas e fluxos longos
+  'n8n': Ferramenta para automação no-code/low-code
+    Permite criar fluxos de integração visuais
+    Ele se conecta com vários outroso serviços
+    Ideal para: montar fluxos simples e funcionais sem codar quase nada
+
+#02 Casos de Uso em Chatbots e Assistentes Virtuais
+  Chatbots são programas que simulam conversas com seres humanos, geralmente através de texto (às vezes por voz)
+  Eles podem:
+    Responder perguntas frequentes
+    Guiar o usuário por um processo
+    Coletar informações
+    Resolver dúvidas simples
+    E cada vez mais agir como verdadeiros assistentes inteligentes
+  Os LLMs entendem o contexto da conversa
+    Geram respostas em linguagem natural, adaptada ao tom
+    Pode interpretar perguntas fora do escopo pré-definido
+    Aprende a responder com base no histórico do usuário
+  Estrutura básica do Chatbot:
+    Interface do usuário
+    Backend que procecssa a conversa
+    LLM (modelo de linguagem)
+    Contexto ou memória
+  Desafios na implementação de Chatbots:
+    Compreensão de contexto prolongado
+    Custo de operação
+    Risco de respostas inapropriadas ou incorretas
+    Limitações de personalização sem o fine-tuning
+
+#03 Proposição de Novas Aplicações de LLMs
+  Pontos de entradas para ideias de LLMs:
+    Onde as pessoas perdem tmepo com tarefas repetitivas?
+    Quais processos exigem muito esforço para pouco resultado?
+    O que poderia ser automatizado, sem perder o toque humano?
+    Que tipo de dúvida ou decisão aparece toda hora?
+    Que informação as pessoas vivem procurando, mas nunca encontram fácil?
+  6 propostas para desenvolver uma aplicação com LLM:
+    Entenda o contexto
+    Formule o problema
+    Defina o que o LLM vai resolver
+    Projete um protótipo
+    Validde com usuários reais
+    Refine, itere, documente
+  Dicas criativas para pensar em processos de IA:
+    Combine coisas improváveis
+    Pense em fluxos, e não só em respostas
+    Use exemplos reais como ponto de partida
+    Brinque com os prompts
+    Fale com gente de fora da sua área

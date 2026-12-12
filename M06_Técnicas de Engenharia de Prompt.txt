@@ -1,0 +1,33 @@
+#01 Conhecendo o Prompt
+  Prompt é uma instrução incial para que o modelo realize uma tarefa
+  O prompt é importante para interação entre humano e máquina
+
+#02 Componentes de um Prompt
+  'Instruções':
+    Orientam o modelo sobre a tarefa a ser realizada, especificando o que fazer, como "Resuma o texto abaico em três frases objetivas"
+  'Exemplos (Few-shot Learning)':
+    Apresentam 'pares de entrada e saída' esperados, mostrando ao modelo o comportamento ou formato ideal para a tarefa definida
+  'Contexto ou Configuração':
+    Define o papel do modelo e o cneário, como "Você é um assistente de IA que simplifica explicações técnicas para iniciantes em tecnologia"
+  'Restrições ou Limitações':
+    Limitam a resposta em termos de extensão ou escopo, como "Responda em até 50 palavras, sem incluir opiniões ou dados fictícios"
+    Isso evita que ele se alongue muito na explicação
+  'Conteúdo Principal':
+    Texto central para processamento ccomo um parágrafo, tabela ou documento que o modelo deve analisar, traduzir ou resumir
+    Ele é um combinado de instruções e a tarefa que ele deve realizar
+  'Indicações':
+    Guiam o modelo para gerar saídas específicas, usando estímulos como "Liste pontos principais" ou "Responda como um parágrafo único"
+  'Formato de Saída':
+    Especifica a forma da resposta, como "Apresente no formato JSON" ou "Liste os resultados como uma sequência de tópicos claros"
+  'Conteúdo de Suporte':
+    Dados extras que ajudam a tarefa, como datas ou preferências, por exemplo: "Use o contexto atual de dezembro de 2024 nas respostas"
+
+#03 Técnicas de Engenharia de Prompt
+  Engenharia de prompt é todo o processo estratégico para criar, ajustar e otimizar os nossos prompts
+  'Instruções claras': Técnica que organiza o prompt para que as instruções sejam objetivas, detalhadas e colocadas no inicio para maior clareza
+  'Guardrails': Técnicas para limitar respostas, evitando conteúdos prejudiciais, irrelevantes ou incorretos, alinhado o modelo a padrões éticos
+  'Preparar a saída': Define palavras ou frases no final do primpt que ajudam a moldar o formato da resposta, tornando-a mais estruturadad e clara
+  'Solicitação de cadeia de pensamento': Instrução para que o modelo responda passo a passo, exlicando o raciocínio até chegar a conclus final
+  'Especificar estrutura de saída': Indica o formato exato de resposta, como JSON ou listas, ajudando a obter resultados organizados e úteis
+  'Dividindo a tarefa': Quebra uma tarefa complexa em várias etapas menores, facilitando para o modelo responder de forma lógica e organizada
+  'Adicionando sintaxe clara': Organiza o prompt com formatações como listas, títulos ou tabelas, tornando as instruções mais visuais e compreensiveis
