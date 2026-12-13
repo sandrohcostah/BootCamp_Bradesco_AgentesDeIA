@@ -1,0 +1,48 @@
+#01 Operadores aritméticos
+  Adição +
+  Subtração -
+  Multiplicação *
+  Divisão /
+  Divisão inteira //
+  Módulo %
+  Exponenciação **
+  A definição indica a seguinte ordem como a correta:
+    Parênteses
+    Expoêntes
+    Multiplicação e Divisão
+    Somas e subtrações
+
+#02 Operadores de comparação
+  Igualdade ==
+  Diferença !=
+  Maior >
+  Maior ou igual >=
+
+#03 Operadores de atribuição
+  Atribuição simples: saldo = 500 (adiciona ou substitui 500 a variável saldo)
+  Atribuição com adição: saldo += 200 (adiciona + 200 a variável saldo)
+  Atribuição com subtração: saldo -= 200
+  Atribuição com Multiplicação: saldo *= 2
+  Todos Operadores[...]
+
+#04 Operadores lógicos
+  Quando um operador de comparação é usado, o resultado é um booleano (True ou False)
+  Saldo >= limite (se saldo for maior ou igual a limite retornará True)
+  not 10 > 15 (not é negação da comparação feita, então dá True)
+  saldo = 1000, saque = 250, limite = 200, conta_especial = True
+    (saldo >= saque and saque <= limite) or (conta_especial and saldo >= saque)
+
+#05 Operadores de identidade
+  São usados para comparar se os dois objetos testados ocupam a mesma posição na memória
+  operador é o 'is'
+  curso = "python"
+  nome_curso = curso
+    curso is nome_curso (Vai ser Ture)
+    curso is not nome_curso (Vai ser False)
+
+#05 Operadores de associação
+  São usados para verificar se um objeto está presente em uma sequência
+  operador é o 'in'
+  frutas = ["laranja", "uva", "limão"]
+    "uva" in frutas (Vai ser True)
+    "maçã" not in frutas (Também vai ser True porque não está na lista)

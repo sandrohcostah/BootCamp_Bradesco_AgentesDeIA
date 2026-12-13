@@ -1,0 +1,79 @@
+#01 Introdução ao Tratamento de Exceções e Depuração em Python
+  Tratamento de Exceções permite que o python lide com os erros sem quebrar a aplicação
+  O Traceback é um relatório que o python fornece quando ocorre um erro
+    Ele mostra onde o erro foi gerado e qual o tipo de exceção gerada
+  Tipos de erro em python:
+    'SyntaxError'
+      Erro de sintaxe
+      Ocorre quando o programa não segue as regras de sintaxe do python
+    'TypeError'
+      Operação com tipo incorreto
+    'ValueError'
+      Valor inválido
+    'ZeroDivisionError'
+      Divisão por zero
+    'FileNotFoundError'
+      Arquivo não encontrado
+
+#02 Blocos Try-Except e Exceções Personalizadas em Python
+  O bloco 'try' permite tentarr executar um código,
+    Se ocorrer um erro, o 'except' captura esse erro
+    'except' permite que o programa trata o erro de forma mais controlada
+  Exemplo:
+    try:
+      numero = 10/0
+      print(numero)
+    except ZeroDivisionError:
+      print("Erro: Divisão por zero")
+  O 'finally' executa independentemente de ocorrer o erro ou não
+    Ajuda a garantir que algumas ações executem mesmo após o erro
+    Exemplo:
+      try:
+        numero = int("10")
+      except ValueError:
+        print("Erro de conversão")
+      finally:
+        print("Execução finalizada")
+
+#03 Ferramentas e Técnicas de Depuração em Python
+  A palavra 'raise' permite gerar um erro manualmente
+  Útil quando precisa garantir se determinadas regras são seguidas
+  Exemplo:
+    'Se a idade for menor que zero, ele retorna que idade não pode ser negativa'
+    if idade < 0:
+      raise ValueError("Idade não pode ser negativa")
+  'Depurar' significa encontrar erros no código
+    Processo usado para investigar um comportamento no sistema
+    Forma boa de depurar é usar o print()
+  'Stack trace'
+    Quando um erro ocorre, o Python mostra um 'stack trace'
+    Ele indica:
+      Onde ocorreu o erro
+      Qual linha causou o problema
+
+#04 Registro de Logs e Monitoramento de Aplicações em Python
+  Python possui um módulo chamado 'logging' para registrar informações importantes
+  Exemplo:
+    import logging
+    'Registra as infomrações básicas do programa'
+    logging.basicConfig(level=logging.INFO)
+    logging.info("Programa iniciado")
+  Níveis de log:
+    'DEBUG'
+      informações detalhadas
+    'INFO'
+      informações gerais
+    'WARNING'
+      possíveis problemas
+    'ERROR'
+      erro ocorrido
+    'CRITICAL'
+      erro grave
+
+#05 Código robusto em Python: prevenção de erros, clareza e manutenção
+  Sempre que possível devemos previnir erros antes que aconteçam
+  Mensagens de erro devem ser simples e clara para o usuário
+  Um bom tratamento de exceções torna o código:
+    - Mais seguro
+    - Mais fácil de manter
+    - Mais fácil de depurar

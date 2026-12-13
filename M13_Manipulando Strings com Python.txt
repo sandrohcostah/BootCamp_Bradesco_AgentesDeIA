@@ -1,0 +1,46 @@
+#01 Conhecendo métodos úteis da classe string
+  upper() 'Tudo maiúsculo'
+  lower() 'Tudo minúsculo'
+  title() 'Primeira letra maiúscula'
+  strip() 'Remove todos os espaços em branco'
+  lstrip() 'Remove só espaços em branco a esquerda'
+  rstrip() 'Remove só espaços em branco a direita'
+  center(10, "_") 'Se a palavra tiver menos de 10 caracteres ele preenche os caracteres faltantes em volta com _ (se não informar nada, ele coloca espaços em branco)'
+  curso = "Python"
+  print(".".join(curso)) 'Mostra "P.y.t.h.o.n" na saída'
+
+#02 Interpolação de variáveis
+  Em python temos 3 formas de interpolar variáveis em strings:
+    1. É o sinal '%' 'Precisa informar as variáveis na ordem' (Não é recomendada, boas práticas usam as duas ultimas)
+      print("Olá, me chamo %s. Tenho d% anos de idade." % (nome, idade)) 
+    2. Usando o método 'format'
+      'Precisa informar as variáveis na ordem'
+      print("Olá, me chamo {}. Tenho {} anos de idade.".format(nome, idade))
+      'Informa a posição das variáveis'
+      print("Olá, me chamo {2}. Tenho {1} anos de idade.".format(idade, nome)) 
+      'Outro formato, mais fácil de ler'
+      print("Olá, me chamo {nome}. Tenho {idade} anos de idade.".format(nome=nome, idade=idade)) 
+    3. Usando 'f strings' (Mais usada)
+      print("Olá, me chamo {nome}. Tenho {idade} anos de idade.")
+  Exemplo formatando float:
+    PI = 3.14159
+    print(f"Valor de pi: {PI:.2f}") 'Saída: Valor de pi: 3.14'
+    print(f"Valor de pi: {PI:5.2f}") 'Adiciona 5 espaços em branco no começo do float "     3.14"'
+
+#03 Fatiamento de strings
+  É uma técnica usada para retornar substrings (parte da string original), informando o inicio, fim e passo: [start: stop[step]]
+  nome = "Sandro Luiz da Costa"
+  nome[0] 'S'
+  nome[:6] 'Sandro'
+  nome[7:11] 'Luiz'
+  nome[0:11:2] 'Snr uz' Ele pula de dois em dois
+  nome[:] 'Sandro Luiz da Costa'
+  nome[::-1] 'atsoC ad ziuL ordnaS'
+
+#04 String multiplas linhas
+  São definidas informando 3 aspas simples ou duplas durante a atribuição.
+  Elas podem ocupar várias linhas do código, e todos os espaços em branco são incluídos na string final.
+  print(f"""
+    Meu nome é {nome},
+    Estou aprendendo python
+    """)

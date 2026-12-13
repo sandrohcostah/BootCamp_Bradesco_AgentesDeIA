@@ -1,0 +1,59 @@
+#01 Identação e blocos
+  Identar o código é torná-lo mais legível e manutenível
+  Mas no python a identação exerce outro papel
+    Através da identação o interpretador consegue determinar onde um bloco de comando inicia e onde ele termina
+    Se não identar correto ele não funciona
+  Boas práticas:
+    Indicado usar 4 espaços em branco por nível de identação
+  Exemplo:
+    if self.saldo >= valor:
+        self.saldo -= valor
+
+#02 Estruturas condicionais
+  Estrutura condicional permite o desvio de fluxo de controle quando terminadas expressões lógicas são atendidas
+  Usando o 'if'
+    if saldo >= saque: 'Se o valor for verdadeiro ele executa o print'
+      print("Realizando saque")
+  Usando 'if/else'
+    if saldo >= saque: 'Se o valor for verdadeiro ele executa o print'
+      print("Realizando saque")
+    else: 'Se não executa o print abaixo'
+      print("Saldo insuficiente")
+  Usando 'if/elif/else'
+    Não existe um número máximo de elif que pode ser usado
+    if opcao == 1:
+      print(opcao)
+    elif opcao == 2:
+      print(opcao)
+    else:
+      sys.exit("Opção inválida")
+  Podemos criar 'estruturas condicionais aninhadas', basta adicionar estruturas if/elif/else dentro de estruturas if/elif/else
+  O 'if ternário' permite escrever uma condição em uma única linha.
+    Ele é composto por 3 partes:
+      1. é o 'retorno' caso a expressão retorne verdadeiro
+      2. é a 'expressão lógica'
+      3. é o retorno caso a expressão não seja atendida
+      status = "Sucesso" if saldo >= saque else "Falha" Se saldo for maior ou igual a saque então sucesso, se não Falha
+
+#03 Estruturas de repetição
+  São usadas para repetir um trecho de código determinado número de vevzes.
+    Esse número pode ser conhecido previamente ('for')
+    Ou determinado através da expressão lógica ('while')
+  Faz sentido usar o 'for' quando sabemos o número exato de vezes que o nosso bloco de código deve ser executado.
+    texto = input("Informe o texto: ")
+    VOGAIS = "AEIOU"
+    for letra in texto: Pega o texto digitado e procura as vogais nele
+      if letra.upper() in VOGAIS:
+        print(letra, end="")
+    Usando for com 'range'
+      'Mostra os números de 0 a 10, porque 11 é exclusivo'
+      for numero in range(0, 11):
+        print(numero, end=" ")
+      'Mostra os números de 0 a 50 pulando de 5 em 5'
+      for numero in range(0, 51, 5):
+        print(numero, end=" ")
+  O 'while' é usado paraa repetir um bloco quando não sabemos o número de vezes que ele deve ser executado.
+    'Enquanto a opcao for diferente de 0, executa o bloco de código'
+    while opcao != 0:
+      código[...]
+  O comando 'continue' é usado dentro de laços for e while para pular a iteração atual e seguir para a próxima.

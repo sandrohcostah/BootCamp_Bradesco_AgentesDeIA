@@ -1,0 +1,34 @@
+#01 Tipos de dados
+  Tipos servem para definir as caracteristicas e comportamentos de um valor (objeto)
+  Tipos built-in:
+    Númerico: int, float, complex
+    Sequência: list, tupla, range
+    Mapa: dict
+    Coleção: set, fronzenset (parecido com a lista, mas não deixa elementos repetidos)
+    Booleano: bool
+    Binário: bytes, bytearray, memoryview
+    String: str
+
+#02 Modo interativo
+  É o modo em que o interpretador python executa o código na hora da escrita
+  Entrar no modo interativo, no cmd: python
+  Usar o método 'dir()' mostra o escopo local
+  Usar o método 'help()' chama o sistema de ajuda integrado.
+    É possível fazer buscas em modo interativo ou informar por parâmetro qual o nome do módulo, função, classe, método ou variável.
+
+#03 Variáveis e Constantes
+  'Variáveis' nascem com um valor e não decessariamente devem permanecer com o mesmo durante a execução do programa
+    Exemplo:
+      age = 38
+      name = 'Sandro'
+  'Constantes' são utiilizadas para armazenar valores também. Uma constante nasce com um valor e permanece com ele até o final da execução do programa, ou seja, o valor é imutável.
+    Em python usamos uma convenção que diz ao programador que a variável é uma constante. Para fazer isso, você deve criar a variável com nome todo em letras maiúsculas:
+      Exemplo: STATES = ['SC', 'PR']
+  Boas práticas:
+    O padrão de nomes deve ser em snake case: nome_teste
+    Escolher nomes sugestivos para as variáveis e classes
+    Nome de constantes todo em maiúsculas
+
+#04 Funções de entrada e saída
+  A função bultin 'input' é usada quando queremos ler dados de entrada padrão do teclado.
+    Ela sempre recebe um argumento do tipo String

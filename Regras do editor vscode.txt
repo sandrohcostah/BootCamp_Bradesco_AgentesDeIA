@@ -1,0 +1,23 @@
+Usei a minha extensão Custom Code Highlighter para regras de cores /custom-code-highlighter-1.0.0.vsix
+Configuração:
+"customCodeHighlighter.enabled": true,
+  "customCodeHighlighter.rules": [
+    {
+      "text": "#.*",
+      "backgroundColor": "#007ACC",
+      "color": "#FFFFFF",
+      "fontWeight": "bold",
+      "isRegex": true,
+      "caseSensitive": true,
+      "languages": ["plaintext"]
+    },
+    {
+        "text": "'.*'",
+        "backgroundColor": "transparent",
+        "color": "#fcf101",
+        "fontWeight": "bold",
+        "isRegex": true,
+        "caseSensitive": true,
+        "languages": ["plaintext"]
+      }
+  ],
