@@ -1,0 +1,85 @@
+#01 Listas: Criação e acesso aos dados
+  Listas em python podem armazenar de maneira sequencial, qualquer tipo de objeto.
+  Podemos criar listas:
+    Usando o construtor 'list'
+    A função 'range'
+    Colocando valores separados por virgulas dentro de colchetes
+  Listas são 'objetos mutáveis', portante podemos alterar seua valores após a criação
+  Exemplos:
+    frutas = ["laranja", "uva", "banana"]
+    letras = list("python")
+    carro = ["Ferrari", 2020, True]
+  A lista é uma sequência, portanto pordemos acessar seus dados usando indices.
+  O primeiro elemento de um indice começa com 0 sempre
+  Exemplo:
+    frutas = ["maçã", "laranja", "uva"]
+    frutas[0] 'retorna maçã'
+    frutas[-1] 'retorna uva'
+  'Listas aninhadas'
+    Podemos ter listas armazenando outras listas.
+    Com isso podemos criar estruturas bidimensionais (tabelas) e acessar informando os indices de linha e coluna.
+    Exemplo:
+      matriz = [
+        [1, "a", 2],
+        ["b", 3, 4],
+        [6, 5, "c"]
+      ]
+      matriz[0] 'retorna [1, "a", 2]'
+      matriz[0][0] 'retorna 1'
+      matriz[0][-1] 'retorna 2'
+      matriz[-1][-1] 'retorna "c"'
+  'Fatiamento de listas'
+    lista = ["p","y","t","h","o","n"]
+    lista[2:] 'retorna ["t","h","o","n"]'
+    lista[:2] 'retorna ["p","y"]'
+    lista[1:3] 'retorna ["y","t"]'
+    lista[::] '["p","y","t","h","o","n"]'
+    lista[::-1] '["n","o","h","t","y","p"]'
+  Forma mais commum de percorrer uma lista é usando o comando for
+    carros = ["gol","celta","palio"]
+    for carro in carros:
+      print(carro)
+  As vezes é necessário saber qual é o índice do objeto dentro do laço for. Para isso usamos a função enumerate
+    for indice, carro in enumerate(carros):
+      print(f"{indice}: {carro}")
+
+#02 Métodos da classe list
+  'append'
+    Usado para adicionar elemento ao final da lista
+    lista.append(1)
+    lista.append("Python")
+  'clear'
+    Usando quando quero limpar a lista
+    lista.clear() '= lista vazia []'
+  'copy'
+    Faz uma cópia da lista original e evita que seja alterada a original
+    lista.copy()
+  'count'
+    Usado pra contar quantas vezes um objeto aparece dentro da lista
+    cores = ["veermelho","azul","verde","azul"]
+    cores.count("vermelho") 'retorna 1'
+    cores.count("azul") 'retorna 2'
+  'extend'
+    Usando para junta uma lista com outra
+    linguagens = ["python","js","c"]
+    linguagens.extend(["java","csharp"])
+  'index'
+    Ele me mostra qual o índice da primeira ocorrência pesquisada
+    linguagens.index("java") 'retona 3'
+  'pop'
+    Apaga o ultimo elemento da lista
+    linguagens.pop() 'deleta csharp'
+    linguagens.pop(0) 'deleta python'
+  'remove'
+    Diferente do pop você passa o objeto para deletar
+    Ele deleta sempre a primeira ocorrência
+    linguagens.remove("c")
+  'reverse'
+    Reverte uma lista
+    lista.reverse()
+  'sort'
+    Ele ordena a lista
+    lista.sort()
+    lista.sort(reverse=true) 'ordena de trás pra frente'
+  'len'
+    Mostra o tamanho da lista

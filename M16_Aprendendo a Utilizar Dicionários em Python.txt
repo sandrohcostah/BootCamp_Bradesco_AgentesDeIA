@@ -1,0 +1,79 @@
+#01 Dicionários: Criação e acesso aos dados
+  Um dicionário é um conmjunto não ordenado de pares chave:valor, onde as chaves são as únicas em uma dada instância do dicionário.
+  Dicionários são delimitados por chaves '{}', e contém uma lista de pares chave:valor separada por vírgulas.
+  Exemplo como criar dicionário:
+    'Forma 1'
+      pessoa = {"nome": "Sandroh", "idade": 38}
+    'Forma 2'
+      pessoa = dict(nome="Sandroh", idade=38)
+    'Adiciona o telefone ao dicionário pessoa'
+      pessoa["telefone"] = "1234-5678"
+  Formas de acessar os dados de um dicionário:
+    pessoa["nome"]
+    pessoa["idade"]
+  Exemplo dicionário aninhado:
+    contatos = {
+      "sandroluizcosta@hotmail.com": {"nome": "Sandroh", "telefone": "1234-5678"}
+    }
+    'Acessar o telefone':
+      contatos["sandroluizcosta@hotmail.com"]["telefone"]
+  'Iterar sobre dicionários'
+    for chave, valor in contatos.items():
+      print(chave, valor) 'Retorna os contatos'
+
+#02 Métodos da classe dict
+  'clear'
+    Limpa os dados do dicionário
+  'copy'
+    Tira uma cópia do dicionário, para não alterar o original
+  'fromkeys'
+    Cria chaves para você com valor "none" ou outro padrão que eu escolher
+    'Cria um dicionário com chaves nome e telefone com os valores none'
+      dict.fromkeys(["nome", "telefone"])
+    'Cria um dicionário com chaves nome e telefone com os valores "vazio"'
+      dict.fromkeys(["nome", "telefone"], "vazio")
+  'get'
+    Uma segunda forma de acessar valores dentro de um dicionário
+    'Se não encontrar a chave retorna none'
+      contatos.get("chave")
+    'Se não encontrar a chave retorna um dicionário vazio'
+      contatos.get("chave", {})
+    'Encontra a chave e retorna os dados "sandroluizcosta@hotmail.com": {"nome": "Sandroh", "telefone": "1234-5678"}'
+      contatos.get("sandroluizcosta@hotmail.com", {})
+  'items'
+    Retorna os itens do dicionário
+      contatos.items() 'dict_items("sandroluizcosta@hotmail.com": {"nome": "Sandroh", "telefone": "1234-5678"})'
+  'keys'
+    Ele retorna só as chaves
+  'pop'
+    Remove um valor, e se ele encontra o valor e remove, ele retorna o valor após remover
+    Se ele não encontrar o valor, ele pode dar erro, pra evitar esse erro, se usa o formato abaixo, onde, caso não encontre o valor, ele retorna "não encontrado"
+      contatos.pop("sandroluizcosta@hotmail.com", "não encontrado")
+  'popitem'
+    Ele remove os items sem informar a chave
+    Ele remove na sequência
+  'setdefault'
+    Muito usado no dia a dia
+    Se a chave existir no dicionário ele retorna o valor, se não existir, ele inclui no dicionário
+    'Como a chave "nome" já existe, ele retorna os dados'
+      contato.setdefault("nome", "Geovana")
+    'Como a chave idade não existe, ele inclui no dicionário e retorna o dicionário'
+      contato.setdefault("idade", 38)
+  'update'
+    Atualiza o dicionário
+    'Atualiza o dicionário pra uma chave só nome'
+      contatos.update({"sandroluizcosta@hotmail.com": {"nome": "San"}})
+  'values'
+    Retorna só os valores, útil quando não sabe as chaves do dicionário
+  'in'
+    Verificar se uma chave existe ou não
+    'Retorna True'
+      "sandroluizcosta@hotmail.com" in contatos
+    'Retorna False'
+      "x@x.com" in contatos
+  'del'
+    Outra forma de remover um valor
+    'Deleta a chave telefone'
+      del contatos["sandroluizcosta@hotmail.com"]["telefone"]
+    'Deleta a chave inteira'
+      del contatos["sandroluizcosta@hotmail.com"]

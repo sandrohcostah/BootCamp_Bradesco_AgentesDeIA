@@ -1,0 +1,74 @@
+#01 Leitura e Escrita de Arquivos TXT
+  Função 'open()' abre um arquivo
+    'r': Leitura
+    'w': Escrita
+    'a': Adiciona conteúdo sem sobrescrever o antigo
+  'Exemplo escrita'
+  with open("nomeArquivo.txt", "w") as arquivo:
+    arquivo.write("Teste criando txt\n")
+  'Exemplo Leitura'
+  with open("nomeArquivo.txt", "r") as arquivo:
+    conteudo = arquivo.read()
+  print(conteudo)
+
+#02 Leitura e Escrita de Arquivos CSV e JSON
+  import CSV
+  dados = [
+    ["nome", "idade", "cidade"],
+    ["Sandro", 38, "Floripa"],
+    ["Maria", 28, "Belo Horizonte"]
+  ]
+  Newline evita que linhas em branco extras apareceçam no arquivo, garante que cada linha seja gravada corretamente
+  'Escrita'
+  with open("pessoas.csv", "w", newline="") as arquivo:
+    writer = csv.writer(arquivo)
+    writer.writerows(dados)
+  'Leitura'
+  with open("pessoas.csv", "r") as arquivo:
+    leitor = csv.reader(arquivo)
+    for linha in leitor:
+      print(linha)
+
+  import JSON
+  dados = {
+    "nome": "Sandro",
+    "idade": 38,
+    "Cidade": "Floripa"
+  }
+  'Escrita'
+  with open("usuario.json", "w") as arquivo:
+    json.dump(dados, arquivo)
+  'Leitura'
+  with open("usuario.json", "w") as arquivo:
+    dados = json.load(arquivo)
+  print(dados)
+
+#03 Integração com Bancos de Dados
+  'Cria tabela'
+    import sqlite3
+    conexao = sqlite3.connect("dados.db")
+    cursor = conexao.cursor()
+    cursor.execute("""
+    CREATE TABLE usuarios(
+      nome TEXT,
+      idade INTEGER
+    )
+    """)
+    conexao.commit()
+  'Insere dados na tabela'
+    import sqlite3
+    conexao = sqlite3.connect("dados.db")
+    cursor = conexao.cursor()
+    cursor.execute(
+      "INSERT INTO usuarios VALUES (?, ?)", ("Sandro", 38)
+    )
+    conexao.commit()
+  'Consultar as informações'
+    import sqlite3
+    conexao = sqlite3.connect("dados.db")
+    cursor = conexao.cursor()
+    cursor.execute(
+      "SELECT * FROM usuarios"
+    )
+    dados = cursor.fetchall()
+    print(dados)

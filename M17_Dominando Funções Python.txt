@@ -1,0 +1,49 @@
+#01
+  Função é um bloco de código identificado por um nome e pode receber uma lista de parâmetros, esses parâmetros podem ou não ter valores padrões.
+  Usar função torna o código mais legível e possibilita o reaproveitamento de código.
+  'Declarar função:'
+    def exibir_mensagem():
+      print("Olá mundo!")
+
+    def exibir_mensagem2(nome):
+      print(f"Olá, {nome}!")
+
+    def exibir_mensagem3(nome="Não informado"): 'se eu não informar nome nenhum ao chamar a função, ele vai usar o "não informado" como retorno padrão'
+      print("olá, {nome}!")
+
+  'Chamar a função'
+    exibir_mensagem()
+    exibir_mensagem2("Sandroh") ou exibir_mensagem2(nome="Sandroh")
+
+  Para retornar um valor, usamos a palavra reservada 'return'
+  Toda função python retorna 'none' por padrão
+  Diferente de outras linguagens de programação, em python uma função pode retornar mais de um valor.
+  'Argumentos nomeados'
+    Funções podem ser chamadas usando argumentos nomeados da forma chave=valor
+    def salvar_carro(marca, modelo, ano, placa):
+      print(f"Carro inserido no banco! {marca}/{modelo}/{ano}/{placa}")
+    Chamar com argumentos nomeados
+      salvar_carro(marca="Fiat", modelo="Palio", ano="1999", placa="ABS-1234") Esse formato é interessante, porque se alguém alterar a  ordem da declaração da função, ele vai funcionar, independente da ordem, porque declara a chave.
+  'Args e kwargs'
+    Podemos combinar parâmetros obrigatórios com args e kwargs.
+    Quando esses são definidos (*args e **kwargs), o método recebe os valores como tupla (*) e dicionário (**) respectivamente.
+    Exemplo chamar a função com kwargs:
+      salvar_carro(**{"marca": "Fiat", "modelo": "Palio", "ano": "1999", "placa": "ABS-1234"})
+#02
+  'Parâmetros especiais'
+    Para uma melhor legibilidade e desempenho, faz sentido restringir a maneira pelo qual argumentos possam ser passados, assim um desenvolvedor precisa apenas olhar para a definição da função para determinar se os itens são passados por posição, posição e nome, ou por nome.
+    'Tudo antes da / é limitado para incluir apenas os registros e tudo após a / pode usar o nome pra criar'
+    def criar_carro(modelo, ano, placa, /, marca, motor, combustivel):
+      print(modelo, ano, placa, marca, motor, combustivel)
+    'Exemplo válido de chamada da função (Sou obrigado a passar o modelo, ano e placa sem argumento nomeado, o restante é opcional passar o argumento)'
+      criar_carro("Palio", 1999, "ABC-1234", marca="Fiat", motor="1.0", combustivel="Gasolina")
+    'Exemplo inválido de chamada de função (tentar colocar chaves nos itens antes da barra)'
+      criar_carro(modelo="Palio", ano=1999, placa="ABC-1234", marca="Fiat", motor="1.0", combustivel="Gasolina")
+    'Exemplo abaixo eu sou obrigado a usar argumentos nomeados (*) em todos'
+      def criar_carro(*, modelo, ano, placa, marca, motor, combustivel):
+      print(modelo, ano, placa, marca, motor, combustivel)
+    'Modelo hibrido, antes da / sou obrigado a usar argumentos por posição, e após o * sou obrigado a usar argumentos nomeados'
+      def criar_carro(modelo, ano, placa, /, *, marca, motor, combustivel):
+        print(modelo, ano, placa, marca, motor, combustivel)
+    'Exemplo válido chamar a função'
+      criar_carro(modelo="Palio", ano=1999, placa="ABC-1234", marca="Fiat", motor="1.0", combustivel="Gasolina")

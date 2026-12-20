@@ -1,0 +1,55 @@
+#01 Fundamentos Avançados: NumPy, Pandas e Matplotlib
+  'Numpy':
+    Bibilioteca usada para trabalhar com arrays e operações matemáticas eficientes
+    import numpy as np
+    array = np.array([1,2,3,4,5])
+    print(array)
+  'Pandas':
+    Usado para manipular dados estruturados como tabelas
+    A principal estrutura de dados é o DataFrame que funciona como uma planilha excel
+    import pandas as pd
+    dados = {
+      "nome": ["Sandro", "Maria"],
+      "idade": [38, 25]
+    }
+    df = pd.DataFrame(dados)
+    print(df)
+  'Matplotlib': Criação de gráficos
+    É uma Bibilioteca usada para criar gráficos e visualização de dados
+    import Matplotlib.pyplot as plt
+    x = [1,2,3,4]
+    y = [10,20,25,30]
+    plt.plot(x,y)
+    plt.show()
+
+#02 Manipulação de Dados com Python
+  'Multiplica cada elemento do array por 2'
+    numeros = np.array([1,2,3,4,5])
+    resultado = numeros * 2
+    print(resultado)
+  'Salvando um DataFrame em csv'
+    df.to_csv("dados.csv", index=False)
+  'Ler dados em csv'
+    df = pd.read_csv("dados.csv")
+
+#03 Operações Básicas e Estatísticas com Pandas
+  'Selecionar apenas uma coluna específica'
+    print(df["preco"]) 'Sem o print também funciona no notebook'
+  'Mostrar média de preços'
+    df["preco"].mean()
+  'Contar itens'
+    df["produto"].count()
+  'Usar o describe mostra os dados estatísticos das colunas numericas (contagem, média, desvio padrão, etc)'
+    df.describe()
+
+#04 Agrupamentos e Integração de Bibliotecas
+  dados = {
+    "produto": ["Notebook", "Mouse", "Teclado", "Mouse", "Teclado"]
+    "preco": [3500,120,150,120,200]
+  }
+  df = pd.DataFrame(dados)
+  'Agrupar por produto e faz a média de preços'
+    df.groupby("produto").mean()
+  'Mostrar num gráfico'
+    plt.bar(df["produto"], df["preco"])
+    plt.show()
